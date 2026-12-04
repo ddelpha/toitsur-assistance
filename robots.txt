@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ddelpha.github.io/toitsur-assistance/sitemap.xml
