@@ -15,34 +15,31 @@ concurrency:
 
 jobs:
   deploy:
-    if: ${{ github.ref == 'refs/heads/main' && vars.OVH_DEPLOY_ENABLED == 'true' }}
+    if: ${{ github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-      - name: Validate deployment configuration
+      - name: Validate client-specific FTP credentials
         env:
           FTP_SERVER: ${{ secrets.OVH_FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.OVH_FTP_USERNAME }}
           FTP_PASSWORD: ${{ secrets.OVH_FTP_PASSWORD }}
-          FTP_PROTOCOL: ${{ vars.OVH_FTP_PROTOCOL }}
-          FTP_PORT: ${{ vars.OVH_FTP_PORT }}
-          FTP_ROOT: ${{ vars.OVH_FTP_ROOT }}
         run: |
           set -eu
-          if [ -z "$FTP_SERVER" ] || [ -z "$FTP_USERNAME" ] || [ -z "$FTP_PASSWORD" ]; then echo "Missing client FTP secrets"; exit 1; fi
-          case "$FTP_PROTOCOL" in ftp|ftps|ftps-legacy) ;; *) echo "Confirm OVH_FTP_PROTOCOL"; exit 1;; esac
-          case "$FTP_PORT" in ''|*[!0-9]*) echo "Confirm OVH_FTP_PORT"; exit 1;; esac
-          case "$FTP_ROOT" in ''|/) echo "Confirm a dedicated client web root"; exit 1;; */) ;; *) echo "Web root must end in /"; exit 1;; esac
+          if [ -z "$FTP_SERVER" ] || [ -z "$FTP_USERNAME" ] || [ -z "$FTP_PASSWORD" ]; then
+            echo "Missing client-specific FTP configuration."
+            exit 1
+          fi
       - name: Upload website to OVH
         uses: SamKirkland/FTP-Deploy-Action@v4.3.6
         with:
           server: ${{ secrets.OVH_FTP_SERVER }}
           username: ${{ secrets.OVH_FTP_USERNAME }}
           password: ${{ secrets.OVH_FTP_PASSWORD }}
-          protocol: ${{ vars.OVH_FTP_PROTOCOL }}
-          port: ${{ vars.OVH_FTP_PORT }}
-          server-dir: ${{ vars.OVH_FTP_ROOT }}
+          protocol: ftp
+          port: 21
+          server-dir: /www/
           dangerous-clean-slate: false
           exclude: |
             **/.git*
