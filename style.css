@@ -195,3 +195,10 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   html { scroll-padding-top: 100px; }
   header { position: sticky; top: 0; z-index: 5; }
 }
+
+/* Galeries de chantiers */
+.project-group { margin-top: 40px; }
+.project-gallery a { display: block; }
+.project-gallery img { aspect-ratio: 4 / 3; object-fit: cover; background: #e5e5e5; }
+.project-gallery a:hover img { opacity: .9; }
+.project-gallery figcaption { line-height: 1.4; }
