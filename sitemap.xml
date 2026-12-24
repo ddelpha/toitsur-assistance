@@ -1,60 +1,67 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://ddelpha.github.io/toitsur-assistance/</loc>
-    <image:image>
-      <image:loc>https://ddelpha.github.io/toitsur-assistance/assets/chantier-1.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://ddelpha.github.io/toitsur-assistance/assets/chantier-2.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://ddelpha.github.io/toitsur-assistance/assets/chantier-3.webp</image:loc>
-    </image:image>
+    <loc>https://toitsur-assistance.fr/entretien-nettoyage-toiture-morlaix.html</loc>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-85.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/gouttiere-feuilles-480.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://ddelpha.github.io/toitsur-assistance/reparation-toiture-morlaix.html</loc>
-    <image:image>
-      <image:loc>https://ddelpha.github.io/toitsur-assistance/assets/taille-ardoise-960.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://ddelpha.github.io/toitsur-assistance/assets/grosses-ardoises-960.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://ddelpha.github.io/toitsur-assistance/assets/faitage-ardoise-960.webp</image:loc>
-    </image:image>
+    <loc>https://toitsur-assistance.fr/fuite-toiture-morlaix.html</loc>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-71.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/bachage-provisoire-toiture-480.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://ddelpha.github.io/toitsur-assistance/fuite-toiture-morlaix.html</loc>
-    <image:image>
-      <image:loc>https://ddelpha.github.io/toitsur-assistance/assets/bachage-provisoire-toiture-960.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://ddelpha.github.io/toitsur-assistance/assets/solin-cheminee-960.webp</image:loc>
-    </image:image>
+    <loc>https://toitsur-assistance.fr/</loc>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-89.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-74.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-71.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-94.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-85.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-91.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-75.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://ddelpha.github.io/toitsur-assistance/zinguerie-gouttieres-morlaix.html</loc>
-    <image:image>
-      <image:loc>https://ddelpha.github.io/toitsur-assistance/assets/gouttiere-descente-zinc-960.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://ddelpha.github.io/toitsur-assistance/assets/solin-cheminee-960.webp</image:loc>
-    </image:image>
+    <loc>https://toitsur-assistance.fr/mentions-legales.html</loc>
   </url>
   <url>
-    <loc>https://ddelpha.github.io/toitsur-assistance/mentions-legales.html</loc>
+    <loc>https://toitsur-assistance.fr/realisations-couverture.html</loc>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-89.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-88.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-87.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-91.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-90.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-77.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-76.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-75.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-74.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-97.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-96.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-94.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-95.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-73.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-72.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-71.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-70.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-79.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-78.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-93.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-92.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-86.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-85.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-84.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-82.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-81.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-80.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://ddelpha.github.io/toitsur-assistance/entretien-nettoyage-toiture-morlaix.html</loc>
-    <image:image>
-      <image:loc>https://ddelpha.github.io/toitsur-assistance/assets/mousse-sur-toiture-960.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://ddelpha.github.io/toitsur-assistance/assets/gouttiere-feuilles-960.webp</image:loc>
-    </image:image>
+    <loc>https://toitsur-assistance.fr/reparation-toiture-morlaix.html</loc>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-74.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-90.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-75.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://ddelpha.github.io/toitsur-assistance/realisations-couverture.html</loc>
+    <loc>https://toitsur-assistance.fr/zinguerie-gouttieres-morlaix.html</loc>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-94.webp</image:loc></image:image>
+    <image:image><image:loc>https://toitsur-assistance.fr/assets/realisations/chantier-71.webp</image:loc></image:image>
   </url>
 </urlset>
